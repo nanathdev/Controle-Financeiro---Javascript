@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+  <meta charset="UTF-8">
+  <title>Controle de Despesas</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+  <div class="container">
+
+
+    <div class="lado-esquerdo">
+        
+      <h1>Despesas</h1>
+
+      <input type="text" id="descricao" placeholder="Descrição">
+      <input type="text" id="valor" placeholder="Valor (ex: 10,50)">
+
+      <button id="adicionar">Adicionar</button>
+
+      <p>Total: R$ <span id="total">0,00</span></p>
+
+      <ul id="lista"></ul>
+    </div>
+
+
+
+    <div class="lado-direito">
+      <canvas id="grafico"></canvas>
+    </div>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
