@@ -14,11 +14,11 @@ Permite adicionar despesas, visualizar o total e remover itens de forma prática
 
 ## Funcionalidades
 
-- ➕ Adicionar despesas
-- 💰 Soma automática do total
-- 🧹 Remover itens da lista
-- 💾 Salvamento automático no navegador (LocalStorage)
-- ⌨️ Suporte à tecla ENTER
+- Adicionar despesas
+- Soma automática do total
+- Remover itens da lista
+- Salvamento automático no navegador (LocalStorage)
+- Suporte à tecla ENTER
 
 
 
